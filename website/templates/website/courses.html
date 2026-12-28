@@ -1,0 +1,133 @@
+
+{% extends 'website/base.html' %}
+
+{% block title %}Courses | EduCollege{% endblock %}
+
+{% block content %}
+
+<section class="container py-5">
+
+    <h1 class="text-center fw-bold mb-2">
+        Our Courses
+    </h1>
+
+    <p class="text-center text-muted mb-5">
+        Choose the right course for your future
+    </p>
+
+    <div class="row g-4">
+
+
+        <!-- Computer Engineering -->
+        <div class="col-md-4">
+
+            <div class="card course-card h-100 shadow-sm">
+
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+                     class="card-img-top"
+                     alt="Computer Engineering">
+
+                <div class="card-body">
+
+                    <h4 class="card-title">
+                        Computer Engineering
+                    </h4>
+
+                    <p class="card-text">
+                        Learn programming, databases, networking,
+                        software development and computer technology.
+                    </p>
+
+                    <p>
+                        <strong>Duration:</strong> 3 Years
+                    </p>
+
+                    <a href="{% url 'contact' %}"
+                       class="btn btn-primary">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Mechanical Engineering -->
+        <div class="col-md-4">
+
+            <div class="card course-card h-100 shadow-sm">
+
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158"
+                     class="card-img-top"
+                     alt="Mechanical Engineering">
+
+                <div class="card-body">
+
+                    <h4 class="card-title">
+                        Mechanical Engineering
+                    </h4>
+
+                    <p class="card-text">
+                        Learn manufacturing, machine design,
+                        engineering materials and mechanical systems.
+                    </p>
+
+                    <p>
+                        <strong>Duration:</strong> 3 Years
+                    </p>
+
+                    <a href="{% url 'contact' %}"
+                       class="btn btn-primary">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Civil Engineering -->
+        <div class="col-md-4">
+
+            <div class="card course-card h-100 shadow-sm">
+
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e"
+                     class="card-img-top"
+                     alt="Civil Engineering">
+
+                <div class="card-body">
+
+                    <h4 class="card-title">
+                        Civil Engineering
+                    </h4>
+
+                    <p class="card-text">
+                        Study construction, structural engineering,
+                        surveying and infrastructure development.
+                    </p>
+
+                    <p>
+                        <strong>Duration:</strong> 3 Years
+                    </p>
+
+                    <a href="{% url 'contact' %}"
+                       class="btn btn-primary">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,143 @@
+
+{% extends 'website/base.html' %}
+
+{% block title %}Home | EduCollege{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero-section">
+
+    <div class="container text-center">
+
+        <h1 class="display-4 fw-bold">
+            Welcome to EduCollege
+        </h1>
+
+        <p class="lead mt-3">
+            Build Your Future With Quality Education
+        </p>
+
+        <a href="{% url 'courses' %}" class="btn btn-primary btn-lg mt-3">
+            Explore Courses
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- About Section -->
+<section class="container py-5">
+
+    <div class="row align-items-center">
+
+        <div class="col-md-6">
+
+            <h2 class="fw-bold">
+                About Our College
+            </h2>
+
+            <p>
+                EduCollege provides quality education, modern facilities,
+                experienced faculty and opportunities for students
+                to develop their skills.
+            </p>
+
+            <p>
+                Our mission is to prepare students for successful careers
+                through academic excellence and practical learning.
+            </p>
+
+        </div>
+
+        <div class="col-md-6">
+
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585"
+                 class="img-fluid rounded shadow"
+                 alt="College building">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Features -->
+<section class="bg-light py-5">
+
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-4">
+            Why Choose Us?
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="card feature-card h-100">
+
+                    <div class="card-body text-center">
+
+                        <h4>📚 Quality Education</h4>
+
+                        <p>
+                            Learn from experienced teachers
+                            and industry professionals.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card feature-card h-100">
+
+                    <div class="card-body text-center">
+
+                        <h4>💻 Modern Labs</h4>
+
+                        <p>
+                            Improve practical skills using
+                            modern laboratories.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card feature-card h-100">
+
+                    <div class="card-body text-center">
+
+                        <h4>🚀 Career Growth</h4>
+
+                        <p>
+                            Develop your skills and prepare
+                            for future career opportunities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
